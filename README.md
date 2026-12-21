@@ -4,7 +4,7 @@ Compile-minifier is a tool to minify and compile a structure code python.
 
 ## Requirements
 
-Python 3.5 to 3.13
+Python 3.8 to 3.15
 
 ## Installation & Usage
 
